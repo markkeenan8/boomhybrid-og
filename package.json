@@ -2,6 +2,10 @@
   "name": "boomhybrid-og",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/content.test.js && node test/validate-api.test.js && node test/analytics.test.js && node test/pipeline.test.js && node test/openai.test.js"
+  },
   "dependencies": {
     "@vercel/og": "^0.6.2"
   }

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sample-strength-001", "content_type": "strength", "topic": "Strength basics: hinge and press", "format": "single_image",
+    "image_title": "Strength: press and hinge", "hook": "A strength session that pairs one heavy lift with a useful press.", "caption": "A strength session that pairs one heavy lift with a useful press. Keep each set smooth and stop with two reps in reserve. Save this for your next strength day. #strengthtraining #hybridtraining #barbelltraining #benchpress #deadlift", "cta": "Save this for your next strength day.", "hashtags": ["#strengthtraining", "#hybridtraining", "#barbelltraining", "#benchpress", "#deadlift"],
+    "workout": { "total_duration_minutes": 35, "difficulty": "intermediate", "equipment": ["barbell", "bench"], "exercises": [
+      { "name": "barbell bench press", "sets": 4, "reps": 6, "weight_kg": 60, "rest_seconds": 120 },
+      { "name": "barbell deadlift", "sets": 3, "reps": 5, "weight_kg": 90, "rest_seconds": 150 }
+    ] }
+  },
+  {
+    "id": "sample-hybrid-001", "content_type": "hybrid", "topic": "Controlled hybrid intervals", "format": "carousel",
+    "hook": "Strength and engine work, with a pace you can repeat.", "caption": "Strength and engine work, with a pace you can repeat. Keep the run controlled so the final station looks like the first. Share with your training partner. #hybridtraining #runningworkout #strengthtraining #hybridathlete #fitnesssession", "cta": "Share with your training partner.", "hashtags": ["#hybridtraining", "#runningworkout", "#strengthtraining", "#hybridathlete", "#fitnesssession"],
+    "slides": [{ "title": "Session", "body": "3 rounds at a repeatable pace" }, { "title": "Run", "body": "400 m run, conversational effort" }, { "title": "Strength", "body": "10 goblet squats, then 8 push-ups" }],
+    "workout": { "total_duration_minutes": 30, "difficulty": "intermediate", "equipment": ["running space", "dumbbell", "clear floor space"], "exercises": [
+      { "name": "running", "duration_seconds": 120 }, { "name": "goblet squat", "sets": 3, "reps": 10, "weight_kg": 20, "rest_seconds": 90 }, { "name": "push-up", "sets": 3, "reps": 8, "rest_seconds": 60 }
+    ] }
+  },
+  {
+    "id": "sample-hyrox-001", "content_type": "hyrox", "topic": "HYROX station practice", "format": "carousel",
+    "hook": "Practise transitions without turning every session into a race.", "caption": "Practise transitions without turning every session into a race. Choose a pace you can repeat across the whole set, then note which station disrupts it most. Save this station session. #hyroxtraining #sledpush #rowingworkout #wallballs #hybridfitness", "cta": "Save this station session.", "hashtags": ["#hyroxtraining", "#sledpush", "#rowingworkout", "#wallballs", "#hybridfitness"],
+    "slides": [{ "title": "Warm up", "body": "5 minutes easy movement" }, { "title": "Main set", "body": "2 rounds: 400 m row, 10 wall balls, 20 m sled push" }],
+    "workout": { "total_duration_minutes": 25, "difficulty": "intermediate", "equipment": ["rower", "wall ball", "target", "sled", "track"], "exercises": [
+      { "name": "rowing", "duration_seconds": 120 }, { "name": "wall ball", "sets": 2, "reps": 10, "weight_kg": 6, "rest_seconds": 60 }, { "name": "sled push", "sets": 2, "duration_seconds": 30, "rest_seconds": 60 }
+    ] }
+  },
+  {
+    "id": "sample-conditioning-001", "content_type": "conditioning", "topic": "Short engine builder", "format": "single_image",
+    "hook": "A short conditioning block with a clear finish.", "caption": "A short conditioning block with a clear finish. Use the first interval to find a pace you can match, not to set a personal best. Which machine do you use most? #conditioningworkout #airbike #intervaltraining #fitnesssession #hybridtraining", "cta": "Which machine do you use most?", "hashtags": ["#conditioningworkout", "#airbike", "#intervaltraining", "#fitnesssession", "#hybridtraining"],
+    "workout": { "total_duration_minutes": 20, "difficulty": "beginner", "equipment": ["air bike", "clear floor space"], "exercises": [
+      { "name": "assault bike intervals", "sets": 6, "duration_seconds": 30, "rest_seconds": 60 }, { "name": "plank", "sets": 3, "duration_seconds": 30, "rest_seconds": 30 }
+    ] }
+  },
+  {
+    "id": "sample-endurance-001", "content_type": "endurance", "topic": "Zone 2 effort guide", "format": "reel_script",
+    "hook": "Zone 2 is controlled, not a race against your watch.", "caption": "Zone 2 is controlled, not a race against your watch. Use a pace where you can speak in short sentences and adjust for hills, heat and fatigue. Save this pacing cue for your next easy session. #endurancetraining #zone2training #runningtips #hybridtraining #aerobicbase", "cta": "Save this pacing cue for your next easy session.", "hashtags": ["#endurancetraining", "#zone2training", "#runningtips", "#hybridtraining", "#aerobicbase"],
+    "slides": [{ "title": "Hook", "body": "Easy means repeatable." }, { "title": "Cue", "body": "Speak in short sentences; reduce pace if you cannot." }],
+    "workout": { "total_duration_minutes": 40, "difficulty": "beginner", "equipment": ["running space"], "exercises": [{ "name": "running", "duration_seconds": 2400 }] }
+  },
+  {
+    "id": "sample-education-001", "content_type": "education", "topic": "How to pace intervals", "format": "carousel",
+    "hook": "The first interval should not be your fastest.", "caption": "The first interval should not be your fastest. Start at a pace you can repeat and compare effort and recovery across the full set, not one isolated split. Share this with someone who starts too hot. #runningtips #intervaltraining #endurancetraining #pacingstrategy #hybridtraining", "cta": "Share this with someone who starts too hot.", "hashtags": ["#runningtips", "#intervaltraining", "#endurancetraining", "#pacingstrategy", "#hybridtraining"],
+    "slides": [{ "title": "Start controlled", "body": "Aim for repeatable efforts." }, { "title": "Recover", "body": "Use the planned recovery instead of adding extra work." }, { "title": "Review", "body": "Compare the full set, not one split." }]
+  },
+  {
+    "id": "sample-challenge-001", "content_type": "challenge", "topic": "Three-session consistency challenge", "format": "carousel",
+    "hook": "A week-long consistency challenge that leaves room for recovery.", "caption": "A week-long consistency challenge that leaves room for recovery. Pick three manageable sessions and record what helped you make time for each one. Which day are you starting? #trainingchallenge #hybridtraining #fitnessroutine #trainingweek #consistency", "cta": "Which day are you starting?", "hashtags": ["#trainingchallenge", "#hybridtraining", "#fitnessroutine", "#trainingweek", "#consistency"],
+    "challenge": { "description": "Complete three manageable training sessions across seven days, with at least one rest day between harder sessions." },
+    "slides": [{ "title": "Choose", "body": "Pick three sessions that fit your week." }, { "title": "Space", "body": "Leave recovery time between harder efforts." }, { "title": "Reflect", "body": "Note what made the routine manageable." }]
+  }
+]
