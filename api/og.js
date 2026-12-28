@@ -13,6 +13,9 @@ const FONT_BOLD_URL =
   'https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Bold.ttf';
 const FONT_REG_URL =
   'https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Regular.ttf';
+// Space Mono is licensed under SIL OFL 1.1. See previews/fonts/space-mono/OFL.txt.
+const SPACE_MONO_DIRECTORY =
+  'https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/spacemono';
 
 async function loadFont(url) {
   try {
@@ -31,6 +34,7 @@ function h(type, style, children) {
 
 export default async function handler(req) {
   const { searchParams } = new URL(req.url);
+  const useSpaceMono = searchParams.get('font') === 'space-mono';
   const raw = searchParams.get('text') || 'BOOM HYBRID\nNo workout supplied';
 
   // Accept both real newlines and literal \n sequences.
@@ -55,9 +59,12 @@ export default async function handler(req) {
   const lineGap = Math.round(bodySize * 0.45);
 
   const [boldFont, regFont] = await Promise.all([
-    loadFont(FONT_BOLD_URL),
-    loadFont(FONT_REG_URL),
+    loadFont(useSpaceMono ? `${SPACE_MONO_DIRECTORY}/SpaceMono-Bold.ttf` : FONT_BOLD_URL),
+    loadFont(useSpaceMono ? `${SPACE_MONO_DIRECTORY}/SpaceMono-Regular.ttf` : FONT_REG_URL),
   ]);
+  if (useSpaceMono && (!boldFont || !regFont)) {
+    return new Response('Space Mono is temporarily unavailable.', { status: 503 });
+  }
   const fonts = [];
   if (boldFont) fonts.push({ name: 'Mono', data: boldFont, weight: 700 });
   if (regFont) fonts.push({ name: 'Mono', data: regFont, weight: 400 });
@@ -71,7 +78,7 @@ export default async function handler(req) {
           {
             display: 'flex',
             fontFamily: family,
-            fontWeight: 400,
+            fontWeight: useSpaceMono ? 700 : 400,
             fontSize: bodySize,
             color: '#ffffff',
             letterSpacing: 1.5,
