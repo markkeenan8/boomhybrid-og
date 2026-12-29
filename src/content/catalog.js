@@ -9,7 +9,7 @@ export const WORKOUT_TEMPLATES = Object.freeze({
   strength: { minMinutes: 20, maxMinutes: 50, minExercises: 2, maxExercises: 5, minPatterns: 2, maxHinges: 1, maxHighFatigue: 2, guidance: 'One main lift plus up to three accessories. Use at most one hinge/deadlift movement; rest 2–3 minutes on challenging compound lifts and 60–120 seconds on accessories.' },
   hybrid: { minMinutes: 20, maxMinutes: 45, minExercises: 3, maxExercises: 5, minPatterns: 2, maxHinges: 1, maxHighFatigue: 3, guidance: 'Pair one strength pattern with one engine or conditioning element. Keep transitions simple and use a repeatable pace.' },
   hyrox: { minMinutes: 20, maxMinutes: 50, minExercises: 3, maxExercises: 6, minPatterns: 2, maxHinges: 1, maxHighFatigue: 3, guidance: 'Use a small number of stations, include an engine element and a functional station, and keep the effort below race-day maximal.' },
-  conditioning: { minMinutes: 10, maxMinutes: 35, minExercises: 2, maxExercises: 4, minPatterns: 2, maxHinges: 1, maxHighFatigue: 3, guidance: 'Use clear work and recovery intervals, a manageable number of movements, and a pace that can be repeated.' },
+  conditioning: { minMinutes: 10, maxMinutes: 40, minExercises: 2, maxExercises: 4, minPatterns: 2, maxHinges: 1, maxHighFatigue: 3, guidance: 'Use clear work and recovery intervals, a manageable number of movements, and a pace that can be repeated.' },
   endurance: { minMinutes: 20, maxMinutes: 120, minExercises: 1, maxExercises: 2, minPatterns: 1, maxHinges: 0, maxHighFatigue: 1, guidance: 'Use an easy, conversational effort cue rather than a generic heart-rate target.' },
 });
 
